@@ -85,6 +85,6 @@ Since 0.0038 < 0.05, reject H0. The squats are significantly lower due to fatigu
 - Always check assumptions: normality, independence, etc.
 - P-values don't measure effect size—use confidence intervals for that.
 
-##Questions?
+## Questions?
 Bruh, buy me cat food: 
 evilmathcat@yandex.com
